@@ -168,3 +168,9 @@ cache.py              # JSON 文件缓存
 
 NAND 物料查询基于 iTXTech fdnext 云端 API（`https://fdnext.itxtech.org`），也可对接自部署的 fdnext 实例。
 数据来源：[FlashMaster](https://fm.itxtech.org) / [fdnext](https://github.com/iTXTech/fdnext)
+
+## 开源协议
+
+Copyright (c) 2026 BA7LCY
+
+本项目以 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0-only）发布。
